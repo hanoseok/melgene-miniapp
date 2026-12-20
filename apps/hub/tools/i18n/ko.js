@@ -646,7 +646,7 @@ module.exports = {
     back: '← 멜진 미니앱으로 돌아가기',
   },
   // 포털 모든 페이지 푸터(소개 · 가이드 · 이용약관 · 개인정보 · 문의). 아래 신뢰 페이지 글은 모두 일반 텍스트(escape).
-  footerNav: { about: '소개', guides: '가이드', terms: '이용약관', privacy: '개인정보처리방침', contact: '문의하기' },
+  footerNav: { about: '소개', guides: '가이드', terms: '이용약관', privacy: '개인정보처리방침', contact: '문의하기', blog: 'AI 브리핑' },
   aboutPage: {
     title: '멜진 미니앱 소개 | 멜진 미니앱',
     description: '멜진 미니앱은 브라우저에서 바로 하는 무료 미니게임·심리테스트·만들기 도구를 12개 언어로 만드는 작은 독립 스튜디오입니다. 어떻게 만들고 확인하는지 소개합니다.',

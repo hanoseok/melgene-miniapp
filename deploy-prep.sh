@@ -259,8 +259,9 @@ if [[ -n "${ROOT_REDIRECT:-}" && "$MAIN_UNIT" == hub ]]; then
   } > "$M/_redirects"
   echo "==> $PORTAL_URL/ -> $ROOT_REDIRECT (301, 첫 화면만)"
 fi
-# 루트 첫 화면을 다른 사이트로 보낼 때(root 모드) 미니앱 서브도메인에 포털 첫 화면만 복사 — 앱 폴더·검색용 파일은 빼고
-if [[ "$MAIN_UNIT" == hub ]]; then
+# 루트 첫 화면을 다른 사이트로 보낼 때(root 모드 + ROOT_REDIRECT) 미니앱 서브도메인에 포털 첫 화면만 복사 — 앱 폴더·검색용 파일은 빼고.
+# ROOT_REDIRECT 가 비면(2026-12-21~) 루트가 포털이므로 복사하지 않는다 → miniapp.melgene.com/ 도 melgene.com/ 으로 301(중복 포털 없음).
+if [[ "$MAIN_UNIT" == hub && -n "${ROOT_REDIRECT:-}" ]]; then
   R="$DIST_DIR/miniapp"
   for f in "$M"/* "$M"/_l; do
     b="$(basename "$f")"

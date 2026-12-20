@@ -645,7 +645,7 @@ module.exports = {
     back: '← Voltar ao Melgene Apps',
   },
   // Rodapé de todas as páginas do portal (Sobre · Guias · Termos · Privacidade · Contato). Texto simples (é escapado).
-  footerNav: { about: 'Sobre nós', guides: 'Guias', terms: 'Termos de uso', privacy: 'Privacidade', contact: 'Contato' },
+  footerNav: { about: 'Sobre nós', guides: 'Guias', terms: 'Termos de uso', privacy: 'Privacidade', contact: 'Contato', blog: 'Briefing de IA' },
   aboutPage: {
     title: 'Sobre nós | Melgene Apps',
     description: 'O Melgene Apps é um pequeno estúdio independente que cria minijogos, testes de personalidade e ferramentas criativas grátis no navegador, em 12 idiomas.',

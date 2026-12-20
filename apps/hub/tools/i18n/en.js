@@ -646,7 +646,7 @@ module.exports = {
     back: '← Back to Melgene Apps',
   },
   // Footer on every portal page (About · Guides · Terms · Privacy · Contact). Trust pages below are plain text (escaped).
-  footerNav: { about: 'About', guides: 'Guides', terms: 'Terms', privacy: 'Privacy', contact: 'Contact' },
+  footerNav: { about: 'About', guides: 'Guides', terms: 'Terms', privacy: 'Privacy', contact: 'Contact', blog: 'AI Briefing' },
   aboutPage: {
     title: 'About Us | Melgene Apps',
     description: 'Melgene Apps is a small independent studio making free browser mini games, personality tests and creation tools in 12 languages. Here is how we build them.',

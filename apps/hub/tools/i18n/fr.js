@@ -645,7 +645,7 @@ module.exports = {
     back: '← Retour à Melgene Apps',
   },
   // Pied de page de toutes les pages du portail (À propos · Guides · Conditions · Confidentialité · Contact). Texte brut (échappé).
-  footerNav: { about: 'À propos', guides: 'Guides', terms: 'Conditions d’utilisation', privacy: 'Confidentialité', contact: 'Contact' },
+  footerNav: { about: 'À propos', guides: 'Guides', terms: 'Conditions d’utilisation', privacy: 'Confidentialité', contact: 'Contact', blog: 'Briefing IA' },
   aboutPage: {
     title: 'À propos | Melgene Apps',
     description: 'Melgene Apps est un petit studio indépendant qui crée des mini-jeux, tests de personnalité et outils créatifs gratuits dans le navigateur, en 12 langues.',

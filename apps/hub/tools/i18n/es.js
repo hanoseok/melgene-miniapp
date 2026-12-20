@@ -644,7 +644,7 @@ module.exports = {
     back: '← Volver a Melgene Apps',
   },
   // Pie de página de todas las páginas del portal (Quiénes somos · Guías · Términos · Privacidad · Contacto). Texto plano (se escapa).
-  footerNav: { about: 'Quiénes somos', guides: 'Guías', terms: 'Términos de uso', privacy: 'Privacidad', contact: 'Contacto' },
+  footerNav: { about: 'Quiénes somos', guides: 'Guías', terms: 'Términos de uso', privacy: 'Privacidad', contact: 'Contacto', blog: 'Resumen de IA' },
   aboutPage: {
     title: 'Quiénes somos | Melgene Apps',
     description: 'Melgene Apps es un pequeño estudio independiente que crea minijuegos, tests de personalidad y herramientas creativas gratis para el navegador en 12 idiomas.',

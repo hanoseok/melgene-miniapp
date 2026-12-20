@@ -645,7 +645,7 @@ module.exports = {
     back: '← Zurück zu Melgene Apps',
   },
   // Fußzeile aller Portalseiten (Über uns · Anleitungen · Nutzungsbedingungen · Datenschutz · Kontakt). Reiner Text (wird escaped).
-  footerNav: { about: 'Über uns', guides: 'Anleitungen', terms: 'Nutzungsbedingungen', privacy: 'Datenschutz', contact: 'Kontakt' },
+  footerNav: { about: 'Über uns', guides: 'Anleitungen', terms: 'Nutzungsbedingungen', privacy: 'Datenschutz', contact: 'Kontakt', blog: 'KI-Briefing' },
   aboutPage: {
     title: 'Über uns | Melgene Apps',
     description: 'Melgene Apps ist ein kleines unabhängiges Studio für kostenlose Browser-Minispiele, Persönlichkeitstests und Kreativ-Tools in 12 Sprachen. So entstehen sie.',

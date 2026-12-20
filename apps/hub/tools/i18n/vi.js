@@ -648,7 +648,7 @@ module.exports = {
     back: '← Quay lại Melgene Apps',
   },
   // Chân trang mọi trang cổng (Giới thiệu · Hướng dẫn · Điều khoản · Quyền riêng tư · Liên hệ). Văn bản thuần (được escape).
-  footerNav: { about: 'Giới thiệu', guides: 'Hướng dẫn', terms: 'Điều khoản sử dụng', privacy: 'Quyền riêng tư', contact: 'Liên hệ' },
+  footerNav: { about: 'Giới thiệu', guides: 'Hướng dẫn', terms: 'Điều khoản sử dụng', privacy: 'Quyền riêng tư', contact: 'Liên hệ', blog: 'Bản tin AI' },
   aboutPage: {
     title: 'Giới thiệu | Melgene Apps',
     description: 'Melgene Apps là một studio độc lập nhỏ làm mini game, trắc nghiệm tính cách và công cụ sáng tạo miễn phí trên trình duyệt bằng 12 ngôn ngữ. Cách chúng tôi làm ra chúng.',

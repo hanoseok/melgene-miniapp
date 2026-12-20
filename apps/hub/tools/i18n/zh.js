@@ -649,7 +649,7 @@ module.exports = {
     back: '← 返回 Melgene 小应用',
   },
   // 门户所有页面的页脚（关于我们 · 攻略 · 使用条款 · 隐私 · 联系我们）。以下信任页面内容均为纯文本（会被转义）。
-  footerNav: { about: '关于我们', guides: '攻略', terms: '使用条款', privacy: '隐私政策', contact: '联系我们' },
+  footerNav: { about: '关于我们', guides: '攻略', terms: '使用条款', privacy: '隐私政策', contact: '联系我们', blog: 'AI 简报' },
   aboutPage: {
     title: '关于我们 | Melgene 小应用',
     description: 'Melgene 小应用是一家小型独立工作室，用 12 种语言制作可在浏览器直接玩的免费小游戏、心理测试和创作工具。来看看我们是怎么做的。',

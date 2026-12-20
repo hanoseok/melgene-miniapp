@@ -195,9 +195,12 @@ function footerHtml(lang, rel, T) {
     const cur = r === rel ? ' aria-current="page"' : '';
     return `    <a href="${G.relHref(from, G.fileOf(lang, r))}"${cur}>${esc(T.footerNav[k])}</a>`;
   }).join('\n');
+  // AI 브리핑 블로그(같은 운영자의 ai.melgene.com — 한국어·영어만) 링크 (사용자 결정 2026-12-21: 포털 복구 + 블로그 연결)
+  const blog = `    <a href="https://ai.melgene.com/${lang === 'ko' ? '' : '?lang=en'}">${esc(T.footerNav.blog)}</a>`;
   return `  <footer class="hub-footer">
     <span>© <span id="year">${new Date().getFullYear()}</span> ${esc(G.brandOf(lang))}</span>
 ${links}
+${blog}
   </footer>`;
 }
 
