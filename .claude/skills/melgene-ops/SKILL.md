@@ -52,6 +52,7 @@ node tools/check-links.js dist        # 배포 빌드 검사(선택)
 - 매 실행마다 확인: AdSense → 사이트(승인 상태·ads.txt 상태) / 정책 센터 / 광고 → 사이트 기준(자동 광고 '사용'). 승인 후에는 라이브에서 `ins.adsbygoogle[data-ad-status="filled"]` 와 `ad_report` 의 ads_filled.
 - ads.txt: `google.com, pub-6807370217216401, DIRECT, f08c47fec0942fa0` — melgene.com/ads.txt 와 miniapp.melgene.com/ads.txt. AdSense 의 "찾을 수 없음"은 재크롤까지 며칠 늦게 바뀐다.
 - 개인 정보·지급 정보 입력은 사용자가 한다. 광고 클릭 추적·유도 금지(정책).
+- **melgene.com 첫 화면은 포털로 둔다**(deploy.env `ROOT_REDIRECT` 비움, 사용자 결정 2026-12-21). 10-14~12-21 동안 첫 화면을 ai.melgene.com 으로 301 했고, 그 상태로 받은 재검토가 11-19 다시 '가치가 별로 없는 콘텐츠'로 거절됐다. 심사 도메인 첫 화면을 다른 사이트로 넘기지 않는다 — AI 브리핑은 포털 푸터 링크로만 연결.
 
 ## 4. 통계 — Supabase SQL Editor
 
